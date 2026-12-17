@@ -1,8 +1,8 @@
-<h1 align="center">Hi, I’m jrmy-ddr.</h1>
+<h1 align="center">Hi, I’m M3urs4ault.</h1>
 <p align="center">
-  <a href="https://jrmy-ddr.github.io/"><strong>Explore my portfolio · jrmy.dev ↗</strong></a>
+  <a href="https://m3urs4ault.github.io/jrmy-ddr.github.io/"><strong>Explore my portfolio · jrmy.dev ↗</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/jrmy-ddr?tab=repositories">Repositories</a>
+  <a href="https://github.com/M3urs4ault?tab=repositories">Repositories</a>
 </p>
 
 ## About me
@@ -28,8 +28,8 @@ I like bringing a little of what I love into what I build. When I was designing 
 
 | Project | What you can do | Team |
 | --- | --- | --- |
-| [SINTA COMPASS](https://github.com/jrmy-ddr/sinta-compass) | Find the right campus office and check what to bring before a visit. | Group 2 |
-| [Fountain Monitor](https://github.com/jrmy-ddr/dsa-programming-project/tree/main/Data%20Structures%20and%20Algorithms) | Locate a drinking fountain and review its water tests and maintenance history. | Syncrew |
-| [Water Relief Ticketing](https://github.com/jrmy-ddr/dsa-programming-project/tree/main/Programming%203) | Report a water issue, review the suggested category and track the request. | Syncrew |
+| [SINTA COMPASS](https://github.com/M3urs4ault/sinta-compass) | Find the right campus office and check what to bring before a visit. | Group 2 |
+| [Fountain Monitor](https://github.com/M3urs4ault/dsa-programming-project/tree/main/Data%20Structures%20and%20Algorithms) | Locate a drinking fountain and review its water tests and maintenance history. | Syncrew |
+| [Water Relief Ticketing](https://github.com/M3urs4ault/dsa-programming-project/tree/main/Programming%203) | Report a water issue, review the suggested category and track the request. | Syncrew |
 
-[Try the interactive examples on my portfolio →](https://jrmy-ddr.github.io/#projects)
+[Try the interactive examples on my portfolio →](https://m3urs4ault.github.io/jrmy-ddr.github.io/#projects)
