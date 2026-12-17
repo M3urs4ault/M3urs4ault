@@ -7,7 +7,7 @@
 
 ## About me
 
-I’m a BSIT student at PUP. I build web and desktop software with my classmates. Most of my projects so far use Python. I’ve worked on a searchable guide to campus services, an interactive map and a ticketing system that runs in the terminal.
+I’m a BSIT student at PUP. I build web and desktop software. Most of my projects so far use Python. I’ve worked on a searchable guide to campus services, an interactive map and a ticketing system that runs in the terminal.
 
 I like digging into the details that change how an app feels to use. What happens when someone reports both a leak and dirty water in the same message? In our ticketing system, the person reporting the problem gets to choose the main issue.
 
