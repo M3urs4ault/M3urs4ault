@@ -13,7 +13,7 @@ I like bringing a little of what I love into what I build. When I was designing 
 
 - 🌱 **Learning next** — I want to go deeper into web development, explore languages beyond Python and try building games.
 - 🎧 **On repeat** — Deftones, Radiohead and Have a Nice Life. My playlists range from shoegaze and post-rock to indie pop.
-- 📚 **Away from the keyboard** — I read Albert Camus, manga and manhwa, and I enjoy Mads Mikkelsen’s films.
+- 📚 **Away from the keyboard** — I read Albert Camus, manga and manhwa, and I enjoy David Fincher’s films.
 
 ## Tools I’ve used in team projects
 
