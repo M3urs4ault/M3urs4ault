@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I’m M3urs4ault.</h1>
 <p align="center">
-  <a href="https://m3urs4ault.github.io/jrmy-ddr.github.io/"><strong>Explore my portfolio · jrmy.dev ↗</strong></a>
+  <a href="https://m3urs4ault.github.io/jrmy-ddr.github.io/"><strong>Explore my portfolio · M3urs4ault ↗</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/M3urs4ault?tab=repositories">Repositories</a>
 </p>
