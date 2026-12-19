@@ -6,6 +6,8 @@
   <a href="https://github.com/M3urs4ault?tab=repositories">Repositories</a>
   &nbsp; · &nbsp;
   <a href="mailto:bjadduru18@gmail.com">Email me</a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/jeremy-adduru-47306b31a">LinkedIn</a>
 </p>
 
 I build web and desktop apps, and I like seeing how people use them. On our campus fountain map, for example, you can type `lounge` to find the fountain beside the student lounge without knowing its ID.
